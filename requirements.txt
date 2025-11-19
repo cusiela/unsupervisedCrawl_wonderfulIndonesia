@@ -1,0 +1,6 @@
+scrapy
+beautifulsoup4
+scikit-learn
+pandas
+numpy
+lxml
